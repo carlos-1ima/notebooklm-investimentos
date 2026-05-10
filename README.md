@@ -1,5 +1,9 @@
 # 📚 NotebookLM — Estudos sobre Investimentos e Mercados Financeiros
 
+[🔗 Abrir NotebookLM](https://notebooklm.google.com/notebook/e9f8bbde-9741-40e2-b8d5-8c81c4979177/preview)
+
+---
+
 ## 📌 Contexto e Objetivos
 
 Este repositório documenta a construção de um caderno temático no Google NotebookLM voltado ao estudo de investimentos financeiros, com foco em:
